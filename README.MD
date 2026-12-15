@@ -3,7 +3,7 @@
 A full-stack web application to track job applications with an AI-powered resume advisor.
 
 **Live Demo:** [https://job-tracker-alpha-sage.vercel.app](https://job-tracker-alpha-sage.vercel.app) 
-**Backend API:** [https://job-tracker-production-7395.up.railway.app/](https://job-tracker-production-7395.up.railway.app/)
+**Backend API:** [https://job-tracker-production-d7bc210a.up.railway.app](https://job-tracker-production-d7bc210a.up.railway.app)
 
 ---
 
