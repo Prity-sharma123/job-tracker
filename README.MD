@@ -146,4 +146,4 @@ npm install && npm run dev
 
 ## Author
 
-Insaf Ahmedh — [LinkedIn](https://www.linkedin.com/in/insaf-ahmedh/) · [Portfolio](https://inscode.github.io/)
+Prity Sharma — [GitHub](https://github.com/Prity-sharma123)
