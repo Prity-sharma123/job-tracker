@@ -106,7 +106,7 @@ App runs at `http://localhost:5173`
 ```bash
 cd backend
 cp src/main/resources/application.yml.example src/main/resources/application.yml
-# Fill in your DB url and JWT secret
+https://job-tracker-production-d7bc210a.up.railway.app
 ./mvnw spring-boot:run
 ```
 
@@ -115,7 +115,7 @@ cp src/main/resources/application.yml.example src/main/resources/application.yml
 ```bash
 cd frontend
 cp .env.example .env
-# Set VITE_API_BASE_URL=http://localhost:8080
+https://job-tracker-alpha-sage.vercel.app 
 npm install && npm run dev
 ```
 
